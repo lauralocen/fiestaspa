@@ -13,80 +13,106 @@
 @font-face{font-family:Nunito;src:url(f/nunito-latin-600-normal.woff2);font-weight:600}
 @font-face{font-family:Nunito;src:url(f/nunito-latin-700-normal.woff2);font-weight:700}
 @font-face{font-family:Nunito;src:url(f/nunito-latin-800-normal.woff2);font-weight:800}
-:root{--cream:#FFF8F3;--blush:#F9DCE2;--blush2:#FCEBEE;--pink:#E7889E;--berry:#8E2A4E;--berry2:#6E1D3B;--ink:#3A2430;--muted:#7A6570;--line:#F0D5DC}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
+:root{--cream:#FFF8F4;--blush:#F9DCE3;--blush2:#FDEEF1;--pink:#E98AA3;--rose:#D4567C;--berry:#8E2A4E;--berry2:#5E1733;--ink:#3A2430;--muted:#7A6570;--line:#F2D7DE;--gold:#C9A15B}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
 body{background:var(--cream);color:var(--ink);font:400 17px/1.6 Nunito,system-ui,sans-serif;overflow-x:hidden}
-img{max-width:100%;display:block}
-a{color:inherit}
-.w{max-width:1120px;margin:0 auto;padding:0 16px}
-.top{position:sticky;top:0;z-index:10;background:rgba(255,248,243,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.top .w{display:flex;align-items:center;justify-content:space-between;height:64px}
+img{max-width:100%;display:block}a{color:inherit}
+.w{max-width:1140px;margin:0 auto;padding:0 20px}
+.serif{font-family:Fraunces,serif}
+.top{position:sticky;top:0;z-index:20;background:rgba(255,248,244,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .w{display:flex;align-items:center;justify-content:space-between;height:66px;gap:16px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
-.brand .dot{width:36px;height:36px;border-radius:50%;background:var(--blush);display:grid;place-items:center;font-size:18px}
-.brand b{font:600 1.15rem/1 Fraunces,serif;color:var(--berry)}
-.brand b em{font-style:italic;font-weight:500}
-.pill{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:12px 22px;font-weight:800;text-decoration:none;transition:transform .15s}
+.mir{width:30px;height:44px;flex:none}.logo{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--pink),var(--berry));display:grid;place-items:center;color:#fff;font:italic 500 1.05rem Fraunces,serif;box-shadow:0 6px 16px rgba(142,42,78,.25)}
+.brand b{font:600 1.2rem/1 Fraunces,serif;color:var(--berry2)}.brand b em{font-style:italic;font-weight:500;color:var(--rose)}
+.nav{display:flex;gap:26px;font-weight:700;font-size:.95rem}.nav a{text-decoration:none;color:var(--berry2)}.nav a:hover{color:var(--rose)}
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:999px;padding:14px 26px;font-weight:800;text-decoration:none;transition:transform .15s,box-shadow .15s;white-space:nowrap}
 .pill:hover{transform:translateY(-2px)}
-.wa{background:#25D366;color:#fff;box-shadow:0 8px 20px rgba(37,211,102,.28)}
-.top .wa{padding:9px 16px;font-size:.92rem}
-.hero{padding:40px 0 56px}
-.hero .w{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center}
-.eyebrow{display:inline-block;background:var(--blush);color:var(--berry);font-weight:800;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:7px 14px;margin-bottom:18px}
-h1{font:600 clamp(2.4rem,6vw,4.1rem)/1.04 Fraunces,serif;color:var(--berry2);letter-spacing:-.01em}
-h1 em{font-style:italic;font-weight:500;color:var(--pink)}
-.hero p.sub{font-size:1.2rem;color:var(--muted);margin:16px 0 26px}
-.hero .ph{position:relative}
-.hero .ph img{border-radius:28px;width:100%;aspect-ratio:4/3.3;object-fit:cover;box-shadow:0 24px 50px rgba(142,42,78,.18)}
-.hero .ph .tag{position:absolute;left:-14px;bottom:22px;background:#fff;border-radius:18px;padding:12px 16px;box-shadow:0 12px 30px rgba(58,36,48,.12);font-weight:700;font-size:.95rem}
-.hero .ph .tag small{display:block;color:var(--muted);font-weight:600;font-size:.8rem}
-.acts{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px}.ig{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--berry);text-decoration:none}
-section{padding:56px 0}
-.sh{text-align:center;max-width:640px;margin:0 auto 32px}
-.sh h2{font:600 clamp(1.9rem,4.4vw,2.8rem)/1.1 Fraunces,serif;color:var(--berry2)}
-.sh h2 em{font-style:italic;font-weight:500;color:var(--pink)}
-.sh p{color:var(--muted);margin-top:10px}
-.cards{display:grid;grid-template-columns:minmax(0,560px);justify-content:center;gap:20px}
-.card{background:#fff;border-radius:26px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column}
-.card .im{position:relative}
-.card .im img{width:100%;height:210px;object-fit:cover}
-.age{position:absolute;top:14px;left:14px;background:var(--berry);color:#fff;font-weight:800;font-size:.82rem;border-radius:999px;padding:7px 13px}
-.card .tx{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1}
-.card h3{font:600 1.6rem/1.15 Fraunces,serif;color:var(--berry2)}
-.card .lead{color:var(--pink);font-weight:800;margin:2px 0 12px}
-.card ul{list-style:none;display:grid;gap:7px;margin-bottom:16px}
-.card li{padding-left:26px;position:relative;font-size:.97rem}
-.card li:before{content:"";position:absolute;left:4px;top:.55em;width:10px;height:10px;border-radius:50%;background:var(--blush);box-shadow:0 0 0 3px #fff,0 0 0 4px var(--pink)}
-.opts{background:var(--blush2);border-radius:16px;padding:12px 14px;margin-bottom:16px;font-size:.92rem}
-.opts b{display:block;color:var(--berry);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}
-.opts div{display:flex;justify-content:space-between;gap:10px;padding:3px 0;border-top:1px dashed var(--line)}
-.opts div:first-of-type{border-top:0}
-.opts span:last-child{color:var(--muted);white-space:nowrap}
-.dl{margin-top:auto;font-weight:800;color:var(--berry);text-decoration:underline;text-underline-offset:3px;font-size:.95rem}
-.pink{background:var(--blush)}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.box{background:#fff;border-radius:24px;padding:26px 28px}
-.box h3{font:600 1.45rem Fraunces,serif;color:var(--berry2);margin-bottom:12px}
-.box li{list-style:none;padding:8px 0 8px 34px;position:relative;border-top:1px solid var(--line)}
+.wa{background:#25D366;color:#fff;box-shadow:0 10px 22px rgba(37,211,102,.3)}
+.ghost{background:#fff;color:var(--berry);border:1.5px solid var(--line)}
+.top .wa{padding:10px 18px;font-size:.92rem}
+.wa svg{width:20px;height:20px;fill:currentColor}
+/* hero */
+.hero{position:relative;padding:56px 0 80px;overflow:hidden}
+.hero:before{content:"";position:absolute;right:-180px;top:-140px;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,var(--blush) 0,rgba(249,220,227,0) 70%);z-index:-1}
+.hero .w{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);color:var(--berry);font-weight:800;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;border-radius:999px;padding:8px 14px 8px 10px;margin-bottom:22px}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--rose);box-shadow:0 0 0 4px var(--blush)}
+h1{font:600 clamp(2.6rem,6.2vw,4.6rem)/1.02 Fraunces,serif;color:var(--berry2);letter-spacing:-.015em}
+h1 em{font-style:italic;font-weight:500;color:var(--rose)}
+.sub{font-size:1.18rem;color:var(--muted);margin:20px 0 30px;max-width:520px}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.chips span{background:var(--blush2);color:var(--berry);border-radius:999px;padding:7px 14px;font-weight:700;font-size:.9rem}
+.art{position:relative;padding:0 10px 30px 30px}
+.art .main{border-radius:240px 240px 32px 32px;width:100%;aspect-ratio:4/4.6;object-fit:cover;object-position:50% 30%;box-shadow:0 30px 60px rgba(142,42,78,.22);border:8px solid #fff}
+.art .mini{position:absolute;left:-6px;bottom:0;width:38%;aspect-ratio:1;object-fit:cover;border-radius:24px;border:6px solid #fff;box-shadow:0 18px 36px rgba(58,36,48,.18);transform:rotate(-5deg)}
+.art .tag{position:absolute;left:0;bottom:10px;background:#fff;border-radius:18px;padding:12px 16px;box-shadow:0 14px 30px rgba(58,36,48,.14);font-weight:800;font-size:.95rem;color:var(--berry2);transform:rotate(-2deg)}
+.art .tag small{display:block;color:var(--muted);font-weight:600;font-size:.8rem}
+.spark{position:absolute;color:var(--gold);font-size:22px}
+/* wave */
+.wave{display:block;width:100%;height:60px;margin-bottom:-1px}
+/* sections */
+section{padding:84px 0}
+.sh{text-align:center;max-width:660px;margin:0 auto 44px}
+.kick{display:block;color:var(--rose);font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;margin-bottom:10px}
+.sh h2{font:600 clamp(2rem,4.6vw,3.1rem)/1.08 Fraunces,serif;color:var(--berry2)}
+.sh h2 em{font-style:italic;font-weight:500;color:var(--rose)}
+.sh p{color:var(--muted);margin-top:14px;font-size:1.08rem}
+.blush{background:var(--blush)}
+/* incluido */
+.inc{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.inc div{background:#fff;border-radius:24px;padding:26px 22px;text-align:center;box-shadow:0 10px 30px rgba(142,42,78,.07)}
+.inc .ic{width:62px;height:62px;margin:0 auto 14px;border-radius:50%;background:var(--blush2);display:grid;place-items:center;font-size:28px}
+.inc h3{font:600 1.2rem Fraunces,serif;color:var(--berry2);margin-bottom:4px}
+.inc p{color:var(--muted);font-size:.95rem}
+/* opciones */
+.opts{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.op{background:#fff;border:1px solid var(--line);border-radius:28px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.op:hover{transform:translateY(-4px);box-shadow:0 22px 44px rgba(142,42,78,.12)}
+.op .im{position:relative}.op img{width:100%;height:220px;object-fit:cover}
+.op .dur{position:absolute;top:14px;right:14px;background:#fff;color:var(--berry2);font-weight:800;font-size:.85rem;border-radius:999px;padding:6px 12px;box-shadow:0 6px 14px rgba(0,0,0,.08)}
+.op .n{position:absolute;left:18px;bottom:-22px;width:46px;height:46px;border-radius:50%;background:var(--berry);color:#fff;display:grid;place-items:center;font:600 1.25rem Fraunces,serif;border:4px solid #fff}
+.op .tx{padding:34px 24px 26px;flex:1;display:flex;flex-direction:column}
+.op h3{font:600 1.45rem/1.15 Fraunces,serif;color:var(--berry2)}
+.op p{color:var(--muted);margin:8px 0 18px;font-size:.98rem}
+.op .pill{margin-top:auto;align-self:flex-start;padding:11px 18px;font-size:.92rem}
+.op.star{border:2px solid var(--pink)}
+.op.star .im:after{content:"La más pedida";position:absolute;top:14px;left:14px;background:var(--rose);color:#fff;font-weight:800;font-size:.8rem;border-radius:999px;padding:6px 12px}
+.age{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:34px}
+.age a{font-weight:800;color:var(--berry);text-underline-offset:4px}
+/* galería */
+.gal{display:grid;grid-template-columns:1.2fr 1fr 1fr;grid-template-rows:240px 240px;gap:14px}
+.gal img{width:100%;height:100%;object-fit:cover;border-radius:24px}
+.gal img:first-child{grid-row:span 2}
+.gal img:last-child{grid-column:span 2}
+.ig2{text-align:center;margin-top:28px}
+/* necesitamos + pasos */
+.two{display:grid;grid-template-columns:1fr 1.4fr;gap:28px;align-items:start}
+.box{background:#fff;border-radius:28px;padding:30px}
+.box h3{font:600 1.5rem Fraunces,serif;color:var(--berry2);margin-bottom:14px}
+.box li{list-style:none;padding:10px 0 10px 36px;position:relative;border-top:1px solid var(--line)}
 .box li:first-child{border-top:0}
-.box li:before{content:"✓";position:absolute;left:0;top:7px;width:24px;height:24px;border-radius:50%;background:var(--blush);color:var(--berry);display:grid;place-items:center;font-weight:800;font-size:.8rem}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:s}
-.step{background:#fff;border:1px solid var(--line);border-radius:24px;padding:26px 24px;text-align:center}
-.step:before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:46px;height:46px;margin:0 auto 12px;border-radius:50%;background:var(--berry);color:#fff;font:600 1.3rem Fraunces,serif}
-.step h3{font:600 1.25rem Fraunces,serif;color:var(--berry2);margin-bottom:6px}
-.step p{color:var(--muted);font-size:.96rem}
-.cta{text-align:center;margin-top:30px}
-footer{background:var(--berry2);color:#FBE6EC;padding:40px 0 30px}
-footer .w{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:center}
-footer b{font:600 1.4rem Fraunces,serif;color:#fff}
-footer b em{font-style:italic;font-weight:500}
-footer nav{display:flex;gap:18px;flex-wrap:wrap;font-weight:700}
-footer nav a{text-decoration:none}
-footer small{display:block;width:100%;opacity:.7;font-size:.85rem;margin-top:8px}
-@media(max-width:860px){.hero .w{grid-template-columns:1fr;gap:28px}.cards,.steps{grid-template-columns:1fr}.two{grid-template-columns:1fr}.hero .ph .tag{left:12px}}
-@media(max-width:480px){.top .wa span{display:none}.hero{padding-top:24px}section{padding:44px 0}}
-
-.gal{margin:48px auto 0;max-width:1080px;padding:0 20px;text-align:center}.gal h3{font-family:Fraunces,serif;font-size:1.7rem;margin:0 0 18px}.gal .gr{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.gal img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:18px}@media(max-width:720px){.gal .gr{grid-template-columns:1fr 1fr}}
+.box li:before{content:"✓";position:absolute;left:0;top:10px;width:24px;height:24px;border-radius:50%;background:var(--blush);color:var(--berry);display:grid;place-items:center;font-weight:800;font-size:.8rem}
+.steps{display:grid;gap:14px;counter-reset:s}
+.step{display:grid;grid-template-columns:56px 1fr;gap:16px;align-items:center;background:#fff;border-radius:24px;padding:20px 22px}
+.step:before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--blush2);color:var(--berry);font:600 1.4rem Fraunces,serif}
+.step h3{font:600 1.2rem Fraunces,serif;color:var(--berry2)}.step p{color:var(--muted);font-size:.96rem}
+/* cta */
+.cta{position:relative;background:linear-gradient(135deg,var(--berry2),var(--berry) 60%,var(--rose));color:#fff;border-radius:36px;padding:56px 40px;text-align:center;overflow:hidden}
+.cta:before,.cta:after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.08)}
+.cta:before{width:300px;height:300px;left:-90px;top:-120px}.cta:after{width:220px;height:220px;right:-60px;bottom:-90px}
+.cta h2{font:600 clamp(2rem,4.6vw,3rem)/1.08 Fraunces,serif;position:relative}.cta h2 em{font-style:italic;font-weight:500;color:#FFC9D7}
+.cta p{opacity:.85;margin:12px auto 26px;max-width:480px;position:relative}
+.cta .acts{justify-content:center;position:relative}
+.cta .ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.35)}
+footer{padding:36px 0 40px;color:var(--muted);font-size:.92rem}
+footer .w{display:flex;flex-wrap:wrap;gap:14px 24px;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:26px}
+footer b{font:600 1.15rem Fraunces,serif;color:var(--berry2)}footer b em{font-style:italic;font-weight:500;color:var(--rose)}
+footer nav{display:flex;gap:18px;flex-wrap:wrap;font-weight:700}footer nav a{text-decoration:none;color:var(--berry)}
+.fab{display:none}
+@media(max-width:900px){.nav{display:none}.hero .w,.two{grid-template-columns:1fr;gap:40px}.opts{grid-template-columns:1fr}.inc{grid-template-columns:1fr 1fr}.gal{grid-template-columns:1fr 1fr;grid-template-rows:200px 200px 200px}.gal img:first-child{grid-row:span 1}.gal img:last-child{grid-column:span 2}}
+@media(max-width:520px){.top .wa span{display:none}.hero{padding:34px 0 60px}section{padding:64px 0}.inc{gap:12px}.inc div{padding:20px 14px}.art{padding:0 4px 24px 18px}.cta{padding:44px 22px;border-radius:28px}
+.fab{display:flex;position:fixed;left:16px;right:16px;bottom:14px;z-index:30}.fab .pill{width:100%}footer{padding-bottom:96px}}
 </style>
 <link rel="canonical" href="https://fiestaspabarcelona.com/">
 <meta property="og:type" content="website"><meta property="og:url" content="https://fiestaspabarcelona.com/"><meta property="og:title" content="Fiesta Spa Barcelona · Fiestas spa de cumpleaños a domicilio"><meta property="og:description" content="Fiestas spa infantiles con clase de skincare, a domicilio en Barcelona."><meta property="og:image" content="https://fiestaspabarcelona.com/img/real-mascarilla.jpg"><meta property="og:locale" content="es_ES">
@@ -94,32 +120,49 @@ footer small{display:block;width:100%;opacity:.7;font-size:.85rem;margin-top:8px
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Fiesta Spa Barcelona","url":"https://fiestaspabarcelona.com/","image":"https://fiestaspabarcelona.com/img/fiesta-spa.jpg","areaServed":"Barcelona","description":"Fiestas spa de cumpleaños a domicilio en Barcelona para niñas de 6 a 16 años.","sameAs":["https://www.instagram.com/fiestaspabarcelona/"]}</script>
 </head>
 <body>
-<header class="top"><div class="w"><a class="brand" href="#"><span class="dot">🌸</span><b>Fiesta Spa <em>Barcelona</em></b></a><a class="pill wa" href="https://wa.me/34711531956?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20una%20fiesta%20spa">💬 <span>WhatsApp</span></a></div></header>
+<header class="top"><div class="w"><a class="brand" href="#"><svg class="mir" viewBox="0 0 44 64" aria-hidden="true"><ellipse cx="22" cy="25" rx="18" ry="22" fill="#FFF6F3" stroke="#C9A15B" stroke-width="3.5"/><path d="M18.5 47h7l-1 15h-5z" fill="#C9A15B"/><text x="22" y="31" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-style="italic" font-size="17" fill="#8E2A4E">fs</text></svg><b>Fiesta Spa <em>Barcelona</em></b></a><nav class="nav"><a href="#opciones">Opciones</a><a href="#incluye">Qué incluye</a><a href="#fotos">Fotos</a><a href="#reservar">Reservar</a></nav><a class="pill wa" href="https://wa.me/34711531956?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20una%20fiesta%20spa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.5-.3z"/></svg><span>WhatsApp</span></a></div></header>
 
 <section class="hero"><div class="w">
-<div><span class="eyebrow">A domicilio en Barcelona</span><h1>Fiestas spa de cumpleaños <em>a domicilio</em></h1><p class="sub">En Barcelona · para niñas de 6 a 16 años. Llevamos todo a vuestra casa: batas, diademas, mascarillas y muchas risas.</p>
-<div class="acts"><a class="pill wa" href="https://wa.me/34711531956?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20una%20fiesta%20spa">💬 Pedir información por WhatsApp</a><a class="ig" href="https://instagram.com/fiestaspabarcelona">📸 @fiestaspabarcelona</a></div></div>
-<div class="ph"><img src="img/real-mascarilla.jpg" alt="Dos niñas con diadema y bata rosa poniéndose mascarilla en una fiesta spa" style="object-position:50% 30%"><div class="tag">🎀 Diadema de regalo<small>para cada invitada</small></div></div>
+<div><span class="eyebrow"><i></i>A domicilio en Barcelona</span>
+<h1>Fiestas spa de cumpleaños <em>para niñas</em></h1>
+<p class="sub">Batas de satén, diademas, mascarillas y su primera clase de skincare. Llevamos todo a vuestra casa y lo dejamos recogido.</p>
+<div class="acts"><a class="pill wa" href="https://wa.me/34711531956?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20una%20fiesta%20spa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.5-.3z"/></svg>Pedir información</a><a class="pill ghost" href="#opciones">Ver opciones</a></div>
+<div class="chips"><span>6 a 16 años</span><span>🎀 Diadema de regalo</span><span>Bata en préstamo</span></div></div>
+<div class="art"><span class="spark" style="left:6px;top:8%">✦</span><span class="spark" style="right:20px;bottom:18%;font-size:16px">✦</span><img class="main" src="img/real-mascarilla.jpg" alt="Dos niñas con diadema y bata rosa poniéndose mascarilla en una fiesta spa"><div class="tag">💗 Su primer día de spa<small>con todas sus amigas</small></div></div>
 </div></section>
 
-<section id="fiestas"><div class="w">
-<div class="sh"><h2>La fiesta spa <em>infantil</em></h2><p>Un cumpleaños para cuidarse, reír y aprender su primera rutina de skincare.</p></div>
-<div class="cards">
-<article class="card"><div class="im"><img src="img/real-mesa.jpg" alt="Niña de espaldas mirándose al espejo en una fiesta spa infantil" style="object-position:50% 45%"><span class="age">6 a 16 años</span></div><div class="tx"><h3>Fiesta spa infantil</h3><p class="lead">Su primera clase de skincare</p><ul><li>Clase de skincare: limpiar, mascarilla, hidratar</li><li>Mascarilla de arcilla que preparan ellas</li><li>Diadema de regalo</li><li>Bata de satén en préstamo</li></ul><div class="opts"><b>Tres opciones</b><div><span>Taller spa + pulsera</span><span>1 h</span></div><div><span>Spa + pinta tu neceser</span><span>1 h 30</span></div><div><span>Spa + pinta tu cepillo</span><span>1 h 30</span></div></div><a class="dl" href="info-fiesta-spa.jpg" download>Descargar la infografía ↓</a></div></article>
+<svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30c240 40 480 40 720 10s480-40 720 0v20H0z" fill="#F9DCE3"/></svg>
+<section class="blush" id="incluye" style="padding-top:60px"><div class="w">
+<div class="sh"><span class="kick">En todas las fiestas</span><h2>Qué <em>incluye</em></h2></div>
+<div class="inc"><div><div class="ic">🧖‍♀️</div><h3>Clase de skincare</h3><p>Limpiar, mascarilla e hidratar, paso a paso.</p></div><div><div class="ic">🥣</div><h3>Su mascarilla</h3><p>De arcilla, preparada por ellas mismas.</p></div><div><div class="ic">🎀</div><h3>Diadema de regalo</h3><p>Para cada invitada, se la llevan a casa.</p></div><div><div class="ic">👘</div><h3>Bata de satén</h3><p>En préstamo durante toda la fiesta.</p></div></div>
+</div></section>
+<svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true" style="transform:scaleY(-1)"><path d="M0 30c240 40 480 40 720 10s480-40 720 0v20H0z" fill="#F9DCE3"/></svg>
 
-</div></div><div class="gal"><h3>Así son nuestras fiestas</h3><div class="gr"><img src="img/real-cumpleanera.jpg" alt="Niña poniendo mascarilla a la cumpleañera" loading="lazy"><img src="img/real-espejo.jpg" alt="Niñas mirándose al espejo con mascarilla" loading="lazy"><img src="img/real-pulsera.jpg" alt="Niña haciendo su pulsera de la amistad" loading="lazy"><img src="img/real-batas.jpg" alt="Niñas de espaldas con batas Birthday Squad y Birthday Princess" loading="lazy"></div></div></section>
+<section id="opciones" style="padding-top:40px"><div class="w">
+<div class="sh"><span class="kick">Fiesta spa infantil · 6 a 16 años</span><h2>Elegid <em>vuestra fiesta</em></h2><p>Las tres incluyen el spa completo. Cambia lo que crean para llevarse a casa.</p></div>
+<div class="opts">
+<article class="op"><div class="im"><img src="img/real-pulsera.jpg" alt="Niña haciendo su pulsera de la amistad" style="object-position:50% 35%" loading="lazy"><span class="dur">1 h</span><span class="n">1</span></div><div class="tx"><h3>Spa + pulsera</h3><p>Después del spa, cada una hace su pulsera de la amistad.</p><a class="pill ghost" href="https://wa.me/34711531956?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20fiesta%20spa%20%2B%20pulsera">Pedir esta →</a></div></article>
+<article class="op"><div class="im"><img src="img/real-cumpleanera.jpg" alt="Niña poniendo mascarilla a la cumpleañera" style="object-position:50% 30%" loading="lazy"><span class="dur">1 h 30</span><span class="n">2</span></div><div class="tx"><h3>Spa + pinta tu neceser</h3><p>Spa completo y cada una decora su propio neceser.</p><a class="pill ghost" href="https://wa.me/34711531956?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20fiesta%20spa%20%2B%20neceser">Pedir esta →</a></div></article>
+<article class="op"><div class="im"><img src="img/real-espejo.jpg" alt="Dos niñas mirándose al espejo con mascarilla" style="object-position:50% 30%" loading="lazy"><span class="dur">1 h 30</span><span class="n">3</span></div><div class="tx"><h3>Spa + pinta tu cepillo</h3><p>Spa completo y cada una personaliza su cepillo del pelo.</p><a class="pill ghost" href="https://wa.me/34711531956?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20fiesta%20spa%20%2B%20cepillo">Pedir esta →</a></div></article>
+</div>
+<div class="age"><a href="info-fiesta-spa.jpg" download>Descargar la infografía ↓</a></div>
+</div></section>
 
-<section class="pink"><div class="w two">
-<div class="box"><h3>Qué incluye</h3><ul><li>Todos los materiales</li><li>Montaje y recogida</li><li>Diadema de regalo</li><li>Bata en préstamo durante la fiesta</li></ul></div>
+<section id="fotos" style="padding-top:20px"><div class="w">
+<div class="sh"><span class="kick">Fotos reales</span><h2>Así son <em>nuestras fiestas</em></h2></div>
+<div class="gal"><img src="img/real-mesa.jpg" alt="Mesa de fiesta spa preparada con espejos y toallas" loading="lazy" style="object-position:50% 40%"><img src="img/real-cumpleanera.jpg" alt="Cumpleañera con mascarilla" loading="lazy"><img src="img/real-espejo.jpg" alt="Niñas mirándose al espejo" loading="lazy" style="object-position:50% 30%"><img src="img/real-batas.jpg" alt="Niñas con batas Birthday Squad" loading="lazy" style="object-position:50% 30%"></div>
+<div class="ig2"><a class="pill ghost" href="https://instagram.com/fiestaspabarcelona">📸 Más fotos en @fiestaspabarcelona</a></div>
+</div></section>
+
+<section class="blush" id="reservar"><div class="w two">
 <div class="box"><h3>Qué necesitamos</h3><ul><li>Mesa y sillas</li><li>Agua cerca para la mascarilla</li><li>Un adulto responsable</li><li>Que nos aviséis de alergias</li></ul></div>
+<div><div class="sh" style="text-align:left;margin:0 0 22px"><span class="kick">Cómo reservar</span><h2>Reservar es <em>muy fácil</em></h2></div>
+<div class="steps"><div class="step"><div><h3>Nos escribís</h3><p>Por WhatsApp: la fecha, cuántas sois y la edad.</p></div></div><div class="step"><div><h3>Elegís la fiesta</h3><p>Os ayudamos a escoger la opción que más os guste.</p></div></div><div class="step"><div><h3>¡A celebrar!</h3><p>Llegamos, montamos todo y lo dejamos recogido.</p></div></div></div></div>
 </div></section>
 
-<section><div class="w">
-<div class="sh"><h2>Reservar es <em>muy fácil</em></h2></div>
-<div class="steps"><div class="step"><h3>Nos escribís</h3><p>Por WhatsApp: la fecha, cuántas sois y la edad.</p></div><div class="step"><h3>Elegís la fiesta</h3><p>Os ayudamos a escoger el formato y la opción.</p></div><div class="step"><h3>¡A celebrar!</h3><p>Llegamos, montamos todo y lo dejamos recogido.</p></div></div>
-<div class="cta"><a class="pill wa" href="https://wa.me/34711531956?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20una%20fiesta%20spa">💬 Reservar fecha por WhatsApp</a></div>
-</div></section>
+<section><div class="w"><div class="cta"><h2>¿Celebramos su <em>cumple spa</em>?</h2><p>Escribidnos con la fecha y cuántas niñas sois. Os respondemos enseguida.</p><div class="acts"><a class="pill wa" href="https://wa.me/34711531956?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20una%20fiesta%20spa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.5-.3z"/></svg>Reservar por WhatsApp</a><a class="pill ghost" href="https://instagram.com/fiestaspabarcelona">@fiestaspabarcelona</a></div></div></div></section>
 
-<footer><div class="w"><b>Fiesta Spa <em>Barcelona</em></b><nav><a href="https://instagram.com/fiestaspabarcelona">Instagram · @fiestaspabarcelona</a><a href="https://wa.me/34711531956">WhatsApp · 711 53 19 56</a></nav><small>Un proyecto de Lannex Lab</small></div></footer>
+<footer><div class="w"><a class="brand" href="#"><svg class="mir" viewBox="0 0 44 64" aria-hidden="true"><ellipse cx="22" cy="25" rx="18" ry="22" fill="#FFF6F3" stroke="#C9A15B" stroke-width="3.5"/><path d="M18.5 47h7l-1 15h-5z" fill="#C9A15B"/><text x="22" y="31" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-style="italic" font-size="17" fill="#8E2A4E">fs</text></svg><b>Fiesta Spa <em>Barcelona</em></b></a><nav><a href="https://instagram.com/fiestaspabarcelona">Instagram</a><a href="https://wa.me/34711531956">WhatsApp · 711 53 19 56</a></nav><span>Un proyecto de Lannex Lab</span></div></footer>
+<div class="fab"><a class="pill wa" href="https://wa.me/34711531956?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20una%20fiesta%20spa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.5-.3z"/></svg>Pedir información por WhatsApp</a></div>
 </body>
 </html>
