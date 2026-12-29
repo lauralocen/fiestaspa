@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fiesta Spa Barcelona · Fiestas spa de cumpleaños a domicilio</title>
+<meta name="description" content="Fiestas spa de cumpleaños a domicilio en Barcelona para niñas, adolescentes y amigas: mini spa, fiesta spa con clase de skincare y spa entre amigas.">
+<style>
+@font-face{font-family:Fraunces;src:url(f/fraunces-latin-500-normal.woff2);font-weight:500}
+@font-face{font-family:Fraunces;src:url(f/fraunces-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:Fraunces;src:url(f/fraunces-latin-500-italic.woff2);font-style:italic;font-weight:500}
+@font-face{font-family:Nunito;src:url(f/nunito-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:Nunito;src:url(f/nunito-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:Nunito;src:url(f/nunito-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:Nunito;src:url(f/nunito-latin-800-normal.woff2);font-weight:800}
+:root{--cream:#FFF8F3;--blush:#F9DCE2;--blush2:#FCEBEE;--pink:#E7889E;--berry:#8E2A4E;--berry2:#6E1D3B;--ink:#3A2430;--muted:#7A6570;--line:#F0D5DC}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font:400 17px/1.6 Nunito,system-ui,sans-serif;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+.w{max-width:1120px;margin:0 auto;padding:0 16px}
+.top{position:sticky;top:0;z-index:10;background:rgba(255,248,243,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .w{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand .dot{width:36px;height:36px;border-radius:50%;background:var(--blush);display:grid;place-items:center;font-size:18px}
+.brand b{font:600 1.15rem/1 Fraunces,serif;color:var(--berry)}
+.brand b em{font-style:italic;font-weight:500}
+.pill{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:12px 22px;font-weight:800;text-decoration:none;transition:transform .15s}
+.pill:hover{transform:translateY(-2px)}
+.wa{background:#25D366;color:#fff;box-shadow:0 8px 20px rgba(37,211,102,.28)}
+.top .wa{padding:9px 16px;font-size:.92rem}
+.hero{padding:40px 0 56px}
+.hero .w{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center}
+.eyebrow{display:inline-block;background:var(--blush);color:var(--berry);font-weight:800;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:7px 14px;margin-bottom:18px}
+h1{font:600 clamp(2.4rem,6vw,4.1rem)/1.04 Fraunces,serif;color:var(--berry2);letter-spacing:-.01em}
+h1 em{font-style:italic;font-weight:500;color:var(--pink)}
+.hero p.sub{font-size:1.2rem;color:var(--muted);margin:16px 0 26px}
+.hero .ph{position:relative}
+.hero .ph img{border-radius:28px;width:100%;aspect-ratio:4/3.3;object-fit:cover;box-shadow:0 24px 50px rgba(142,42,78,.18)}
+.hero .ph .tag{position:absolute;left:-14px;bottom:22px;background:#fff;border-radius:18px;padding:12px 16px;box-shadow:0 12px 30px rgba(58,36,48,.12);font-weight:700;font-size:.95rem}
+.hero .ph .tag small{display:block;color:var(--muted);font-weight:600;font-size:.8rem}
+.acts{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px}.ig{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--berry);text-decoration:none}
+section{padding:56px 0}
+.sh{text-align:center;max-width:640px;margin:0 auto 32px}
+.sh h2{font:600 clamp(1.9rem,4.4vw,2.8rem)/1.1 Fraunces,serif;color:var(--berry2)}
+.sh h2 em{font-style:italic;font-weight:500;color:var(--pink)}
+.sh p{color:var(--muted);margin-top:10px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#fff;border-radius:26px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column}
+.card .im{position:relative}
+.card .im img{width:100%;height:210px;object-fit:cover}
+.age{position:absolute;top:14px;left:14px;background:var(--berry);color:#fff;font-weight:800;font-size:.82rem;border-radius:999px;padding:7px 13px}
+.card .tx{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1}
+.card h3{font:600 1.6rem/1.15 Fraunces,serif;color:var(--berry2)}
+.card .lead{color:var(--pink);font-weight:800;margin:2px 0 12px}
+.card ul{list-style:none;display:grid;gap:7px;margin-bottom:16px}
+.card li{padding-left:26px;position:relative;font-size:.97rem}
+.card li:before{content:"";position:absolute;left:4px;top:.55em;width:10px;height:10px;border-radius:50%;background:var(--blush);box-shadow:0 0 0 3px #fff,0 0 0 4px var(--pink)}
+.opts{background:var(--blush2);border-radius:16px;padding:12px 14px;margin-bottom:16px;font-size:.92rem}
+.opts b{display:block;color:var(--berry);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}
+.opts div{display:flex;justify-content:space-between;gap:10px;padding:3px 0;border-top:1px dashed var(--line)}
+.opts div:first-of-type{border-top:0}
+.opts span:last-child{color:var(--muted);white-space:nowrap}
+.dl{margin-top:auto;font-weight:800;color:var(--berry);text-decoration:underline;text-underline-offset:3px;font-size:.95rem}
+.pink{background:var(--blush)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.box{background:#fff;border-radius:24px;padding:26px 28px}
+.box h3{font:600 1.45rem Fraunces,serif;color:var(--berry2);margin-bottom:12px}
+.box li{list-style:none;padding:8px 0 8px 34px;position:relative;border-top:1px solid var(--line)}
+.box li:first-child{border-top:0}
+.box li:before{content:"✓";position:absolute;left:0;top:7px;width:24px;height:24px;border-radius:50%;background:var(--blush);color:var(--berry);display:grid;place-items:center;font-weight:800;font-size:.8rem}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:24px;padding:26px 24px;text-align:center}
+.step:before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:46px;height:46px;margin:0 auto 12px;border-radius:50%;background:var(--berry);color:#fff;font:600 1.3rem Fraunces,serif}
+.step h3{font:600 1.25rem Fraunces,serif;color:var(--berry2);margin-bottom:6px}
+.step p{color:var(--muted);font-size:.96rem}
+.cta{text-align:center;margin-top:30px}
+footer{background:var(--berry2);color:#FBE6EC;padding:40px 0 30px}
+footer .w{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:center}
+footer b{font:600 1.4rem Fraunces,serif;color:#fff}
+footer b em{font-style:italic;font-weight:500}
+footer nav{display:flex;gap:18px;flex-wrap:wrap;font-weight:700}
+footer nav a{text-decoration:none}
+footer small{display:block;width:100%;opacity:.7;font-size:.85rem;margin-top:8px}
+@media(max-width:860px){.hero .w{grid-template-columns:1fr;gap:28px}.cards,.steps{grid-template-columns:1fr}.two{grid-template-columns:1fr}.hero .ph .tag{left:12px}}
+@media(max-width:480px){.top .wa span{display:none}.hero{padding-top:24px}section{padding:44px 0}}
+</style>
+<link rel="canonical" href="https://fiestaspabarcelona.com/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://fiestaspabarcelona.com/"><meta property="og:title" content="Fiesta Spa Barcelona · Fiestas spa de cumpleaños a domicilio"><meta property="og:description" content="Mini spa, fiesta spa con clase de skincare y spa entre amigas, a domicilio en Barcelona."><meta property="og:image" content="https://fiestaspabarcelona.com/img/fiesta-spa.jpg"><meta property="og:locale" content="es_ES">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23A8325E'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia,serif' font-size='30' fill='%23FBE9EE'%3EFS%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Fiesta Spa Barcelona","url":"https://fiestaspabarcelona.com/","image":"https://fiestaspabarcelona.com/img/fiesta-spa.jpg","areaServed":"Barcelona","description":"Fiestas spa de cumpleaños a domicilio en Barcelona: mini spa, fiesta spa y spa entre amigas.","sameAs":["https://www.instagram.com/fiestaspabarcelona/"]}</script>
+</head>
+<body>
+<header class="top"><div class="w"><a class="brand" href="#"><span class="dot">🌸</span><b>Fiesta Spa <em>Barcelona</em></b></a><a class="pill wa" href="https://wa.me/34711531956?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20una%20fiesta%20spa">💬 <span>WhatsApp</span></a></div></header>
+
+<section class="hero"><div class="w">
+<div><span class="eyebrow">A domicilio en Barcelona</span><h1>Fiestas spa de cumpleaños <em>a domicilio</em></h1><p class="sub">En Barcelona · para niñas y amigas. Llevamos todo a vuestra casa: batas, diademas, mascarillas y muchas risas.</p>
+<div class="acts"><a class="pill wa" href="https://wa.me/34711531956?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20una%20fiesta%20spa">💬 Pedir información por WhatsApp</a><a class="ig" href="https://instagram.com/fiestaspabarcelona">📸 @fiestaspabarcelona</a></div></div>
+<div class="ph"><img src="img/fiesta-spa.jpg" alt="Dos amigas poniéndose una mascarilla en una fiesta spa"><div class="tag">🎀 Diadema de regalo<small>para cada invitada</small></div></div>
+</div></section>
+
+<section id="fiestas"><div class="w">
+<div class="sh"><h2>Una fiesta para <em>cada edad</em></h2><p>Tres formatos pensados para que cada edad lo disfrute a su manera.</p></div>
+<div class="cards">
+<article class="card"><div class="im"><img src="img/mini-spa-ninas.jpg" alt="Niñas en una fiesta mini spa con pepino en los ojos"><span class="age">6 a 9 años</span></div><div class="tx"><h3>Mini spa</h3><p class="lead">Su primer día de spa</p><ul><li>Mascarilla por parejas, con pincel</li><li>Momento relax con pepino en los ojos</li><li>Crema hidratante para terminar</li><li>Pulsera de la amistad</li><li>Diadema de regalo</li></ul><a class="dl" href="info-mini-spa.jpg" download>Descargar la infografía ↓</a></div></article>
+<article class="card"><div class="im"><img src="img/fiesta-spa.jpg" alt="Amigas adolescentes en una fiesta spa con mascarilla"><span class="age">10 a 16 años</span></div><div class="tx"><h3>Fiesta spa</h3><p class="lead">Su primera clase de skincare</p><ul><li>Clase de skincare: limpiar, mascarilla, hidratar</li><li>Mascarilla de arcilla que preparan ellas</li><li>Diadema de regalo</li><li>Bata de satén en préstamo</li></ul><div class="opts"><b>Tres opciones</b><div><span>Taller spa + pulsera</span><span>1 h</span></div><div><span>Spa + pinta tu neceser</span><span>1 h 30</span></div><div><span>Spa + pinta tu cepillo</span><span>1 h 30</span></div></div><a class="dl" href="info-fiesta-spa.jpg" download>Descargar la infografía ↓</a></div></article>
+<article class="card"><div class="im"><img src="img/spa-amigas.jpg" alt="Amigas con toalla en la cabeza y mascarilla" style="object-position:50% 25%"><span class="age">A partir de 16 años</span></div><div class="tx"><h3>Spa entre amigas</h3><p class="lead">Una glow party para la cumpleañera</p><ul><li>Barra de mascarillas para elegir</li><li>Masaje facial con gua sha o rodillo</li><li>Momento cumpleañera y brindis</li></ul><a class="dl" href="info-spa-amigas.jpg" download>Descargar la infografía ↓</a></div></article>
+</div></div></section>
+
+<section class="pink"><div class="w two">
+<div class="box"><h3>Qué incluye</h3><ul><li>Todos los materiales</li><li>Montaje y recogida</li><li>Diadema de regalo</li><li>Bata en préstamo durante la fiesta</li></ul></div>
+<div class="box"><h3>Qué necesitamos</h3><ul><li>Mesa y sillas</li><li>Agua cerca para la mascarilla</li><li>Un adulto responsable</li><li>Que nos aviséis de alergias</li></ul></div>
+</div></section>
+
+<section><div class="w">
+<div class="sh"><h2>Reservar es <em>muy fácil</em></h2></div>
+<div class="steps"><div class="step"><h3>Nos escribís</h3><p>Por WhatsApp: la fecha, cuántas sois y la edad.</p></div><div class="step"><h3>Elegís la fiesta</h3><p>Os ayudamos a escoger el formato y la opción.</p></div><div class="step"><h3>¡A celebrar!</h3><p>Llegamos, montamos todo y lo dejamos recogido.</p></div></div>
+<div class="cta"><a class="pill wa" href="https://wa.me/34711531956?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20una%20fiesta%20spa">💬 Reservar fecha por WhatsApp</a></div>
+</div></section>
+
+<footer><div class="w"><b>Fiesta Spa <em>Barcelona</em></b><nav><a href="https://instagram.com/fiestaspabarcelona">Instagram · @fiestaspabarcelona</a><a href="https://wa.me/34711531956">WhatsApp · 711 53 19 56</a></nav><small>Un proyecto de Lannex Lab</small></div></footer>
+</body>
+</html>
